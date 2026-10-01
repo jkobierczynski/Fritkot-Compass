@@ -1320,6 +1320,14 @@
     "opening_hours": "Tu-Su 17:30-21:30"
   },
   {
+    "id": 14203647801,
+    "name": "A la Bascule",
+    "lat": 50.6088421,
+    "lon": 5.7140248,
+    "address": "Chaussée de Wégimont 364",
+    "opening_hours": "Mo-Th 11:00-14:00,18:00-21:30; Fr-Su 11:00-14:00,18:00-22:00"
+  },
+  {
     "id": 11374651399,
     "name": "A la bascule 2",
     "lat": 50.585258,
@@ -2064,14 +2072,6 @@
     "opening_hours": null
   },
   {
-    "id": 6092673478,
-    "name": "Chez Alain",
-    "lat": 49.5636507,
-    "lon": 5.8348154,
-    "address": "",
-    "opening_hours": null
-  },
-  {
     "id": 7175264157,
     "name": "Chez Alicia",
     "lat": 49.8407489,
@@ -2238,14 +2238,6 @@
     "lon": 4.8781941,
     "address": "",
     "opening_hours": "Mo-Tu 11:30-14:00, 18:00-21:00; Fr 11:30-14:00, 18:00-22:00; Sa 12:00-14:00, 18:00-21:00"
-  },
-  {
-    "id": 6398112944,
-    "name": "Chez Mumu",
-    "lat": 49.5618742,
-    "lon": 5.794887,
-    "address": "",
-    "opening_hours": null
   },
   {
     "id": 13914621872,
@@ -2704,6 +2696,14 @@
     "opening_hours": null
   },
   {
+    "id": 14207921429,
+    "name": "De Friettoren",
+    "lat": 50.7591969,
+    "lon": 4.1591792,
+    "address": "",
+    "opening_hours": "We-Su 17:00-22:00"
+  },
+  {
     "id": 886009927,
     "name": "De frit barak",
     "lat": 50.7516113,
@@ -2789,7 +2789,7 @@
     "lat": 50.9942382,
     "lon": 5.3412779,
     "address": "Halveweg 93",
-    "opening_hours": "Mo-Tu 16:30-21:30; We-Su 11:30-13:30; We-Su 16:30-21:30"
+    "opening_hours": "Mo-Tu 16:30-21:00; We-Su 11:30-13:30,16:30-21:00"
   },
   {
     "id": 4947448183,
@@ -3078,6 +3078,14 @@
     "lon": 3.2373731,
     "address": "Dorpsplein 5, Lendelede",
     "opening_hours": null
+  },
+  {
+    "id": 14232850462,
+    "name": "De Plosj",
+    "lat": 50.8057231,
+    "lon": 4.1562488,
+    "address": "",
+    "opening_hours": "We-Th 17:00-21:00; Fr 17:00-22:00; Sa-Su 17:00-21:00"
   },
   {
     "id": 2423543630,
@@ -3757,7 +3765,7 @@
     "lat": 50.74198,
     "lon": 4.3367635,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "Tu 17:30-21:00; We-Sa 17:30-21:30"
   },
   {
     "id": 6528395611,
@@ -4688,14 +4696,6 @@
     "opening_hours": null
   },
   {
-    "id": 4351705528,
-    "name": "Friterie",
-    "lat": 50.351401,
-    "lon": 5.4540031,
-    "address": "",
-    "opening_hours": null
-  },
-  {
     "id": 5259958440,
     "name": "Friterie",
     "lat": 50.3337045,
@@ -4781,7 +4781,7 @@
     "lat": 49.6795249,
     "lon": 5.5276283,
     "address": "Grand-Rue, Tintigny",
-    "opening_hours": null
+    "opening_hours": "Mo,Tu,Th-Sa 11:30-14:00, Mo,Tu,Th,Sa 17:30-22:00, Fr 17:30-22:30, Su,PH 17:30-22:00"
   },
   {
     "id": 1720241168,
@@ -5704,6 +5704,14 @@
     "opening_hours": "12:00-23:00"
   },
   {
+    "id": 14201584939,
+    "name": "Friterie Jo - Frituur Jo",
+    "lat": 50.7416729,
+    "lon": 3.2025358,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 1021130568,
     "name": "Friterie Joli Bois",
     "lat": 50.701745,
@@ -5773,7 +5781,7 @@
     "lat": 50.1689994,
     "lon": 5.6275546,
     "address": "",
-    "opening_hours": "Th-Su 17:30-21:00"
+    "opening_hours": "Th 17:30-21:00; Fr,Sa 11:30-14:00,17:30-21:30; Su 11:30-14:00,17:30-21:00"
   },
   {
     "id": 2794684986,
@@ -6012,6 +6020,14 @@
     "name": "Friterie Route 99",
     "lat": 50.0615699,
     "lon": 4.5378618,
+    "address": "",
+    "opening_hours": null
+  },
+  {
+    "id": 14174678812,
+    "name": "Friterie Sandwicherie Chez Cornet",
+    "lat": 50.6303034,
+    "lon": 5.5384854,
     "address": "",
     "opening_hours": null
   },
@@ -7104,6 +7120,14 @@
     "opening_hours": "Th,Sa 17:00-22:00; Fr,Su 11:30-13:30,17:00-22:00"
   },
   {
+    "id": 14144230550,
+    "name": "Frituur 't spoor",
+    "lat": 51.1834362,
+    "lon": 3.9856429,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 3857286073,
     "name": "Frituur 't Stad",
     "lat": 51.2210514,
@@ -7125,6 +7149,14 @@
     "lat": 51.2762648,
     "lon": 3.6268676,
     "address": "Stee 17, Sint-Laureins",
+    "opening_hours": null
+  },
+  {
+    "id": 14197117355,
+    "name": "Frituur 't Strooiendorp",
+    "lat": 51.1325944,
+    "lon": 5.2551852,
+    "address": "Lommelsesteenweg 191",
     "opening_hours": null
   },
   {
@@ -7349,7 +7381,7 @@
     "lat": 50.7586601,
     "lon": 4.1620213,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "We-Th 17:00-21:00; Fr 11:30-13:00, 17:00-22:00; Sa 17:00-21:00"
   },
   {
     "id": 2087313759,
@@ -7640,6 +7672,14 @@
     "opening_hours": null
   },
   {
+    "id": 11546256427,
+    "name": "Frituur by Bouillon Bruxelles",
+    "lat": 50.8480845,
+    "lon": 4.3473854,
+    "address": "",
+    "opening_hours": "Tu-Th 12:00-15:00,18:00-22:30; Fr 12:00-15:00,18:00-01:00; Sa 12:00-01:00; Su 12:00-18:00"
+  },
+  {
     "id": 1962427385,
     "name": "Frituur Bèrke",
     "lat": 51.1521488,
@@ -7693,6 +7733,14 @@
     "lat": 50.7878139,
     "lon": 5.4786757,
     "address": "Elderseweg 159, Tongeren",
+    "opening_hours": null
+  },
+  {
+    "id": 14206537648,
+    "name": "Frituur Charlotte",
+    "lat": 50.9302159,
+    "lon": 5.3389376,
+    "address": "Fruitmarkt 24, Hasselt",
     "opening_hours": null
   },
   {
@@ -8006,14 +8054,6 @@
     "lon": 3.270928,
     "address": "Houtmarkt 19",
     "opening_hours": "Tu-Sa 11:00-11:30, 17:00-20:30"
-  },
-  {
-    "id": 12956798033,
-    "name": "Frituur De Keizer",
-    "lat": 51.0420015,
-    "lon": 3.7394415,
-    "address": "",
-    "opening_hours": null
   },
   {
     "id": 10770928205,
@@ -8496,6 +8536,14 @@
     "opening_hours": "Mo-Fr 12:00-22:00, 09:00-18:00; Su 12:00-09:00"
   },
   {
+    "id": 14144227950,
+    "name": "Frituur Den Heikant",
+    "lat": 51.2131707,
+    "lon": 4.0290101,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 684202885,
     "name": "Frituur Den Hout",
     "lat": 51.3244925,
@@ -8772,6 +8820,14 @@
     "name": "Frituur EVA",
     "lat": 50.8081458,
     "lon": 3.1854799,
+    "address": "",
+    "opening_hours": null
+  },
+  {
+    "id": 14144189252,
+    "name": "Frituur Express",
+    "lat": 51.2189586,
+    "lon": 4.0689301,
     "address": "",
     "opening_hours": null
   },
@@ -9392,6 +9448,14 @@
     "opening_hours": null
   },
   {
+    "id": 4146451380,
+    "name": "Frituur La Patata",
+    "lat": 51.2080189,
+    "lon": 4.3930965,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 12728533753,
     "name": "Frituur La Patata",
     "lat": 51.052393,
@@ -9720,6 +9784,14 @@
     "opening_hours": "Th-Su 12:00-21:00"
   },
   {
+    "id": 14144291788,
+    "name": "Frituur Mirella",
+    "lat": 51.2019146,
+    "lon": 4.0364995,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 1916257222,
     "name": "Frituur Molendorp",
     "lat": 51.1690265,
@@ -9992,14 +10064,6 @@
     "opening_hours": "Tu 11:30-14:00,17:00-21:00; We-Sa 11:30-14:00,17:00-22:00; Su 17:00-22:00"
   },
   {
-    "id": 4146451380,
-    "name": "Frituur patatje",
-    "lat": 51.2080189,
-    "lon": 4.3930965,
-    "address": "",
-    "opening_hours": null
-  },
-  {
     "id": 8851465231,
     "name": "Frituur Patatje",
     "lat": 51.1478029,
@@ -10136,6 +10200,14 @@
     "opening_hours": null
   },
   {
+    "id": 2650533641,
+    "name": "Frituur Plankendaal",
+    "lat": 51.0041956,
+    "lon": 4.5175289,
+    "address": "",
+    "opening_hours": "Tu-Th 16:00-21:30, Fr-Su 16:00-22:00"
+  },
+  {
     "id": 316685918,
     "name": "Frituur Plum Pataat",
     "lat": 50.9129683,
@@ -10182,6 +10254,14 @@
     "lon": 4.4739808,
     "address": "",
     "opening_hours": "Su,Mo,PH off; Tu-Th 11:00-14:00,17:00-22:00; Fr 11:00-22:00; Sa 17:00-22:00"
+  },
+  {
+    "id": 10965784612,
+    "name": "Frituur Red Rooster Fast Food",
+    "lat": 51.064668,
+    "lon": 3.1045268,
+    "address": "Stationsstraat 15, Torhout",
+    "opening_hours": "Mo-Fr 11:15-13:30,16:00-22:00; Su 11:30-13:30,17:00-22:00"
   },
   {
     "id": 6655490122,
@@ -11344,6 +11424,14 @@
     "opening_hours": "We-Su 11:00-13:30, 16:00-21:00"
   },
   {
+    "id": 14203774719,
+    "name": "Hiro-Snack",
+    "lat": 50.9437113,
+    "lon": 5.3056971,
+    "address": "Joris van Oostenrijkstraat 70, Kuringen",
+    "opening_hours": null
+  },
+  {
     "id": 13077747679,
     "name": "Hola Frites",
     "lat": 50.5686985,
@@ -11749,7 +11837,7 @@
     "lat": 49.6999174,
     "lon": 5.3106592,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "We-Sa 11:30-14:30, 17:30-22:00; Su 11:30-22:00"
   },
   {
     "id": 11148869228,
@@ -11973,7 +12061,7 @@
     "lat": 49.6981232,
     "lon": 5.3100025,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "Fr-We 11:00-14:00, 18:00-22:00"
   },
   {
     "id": 7553185524,
@@ -12248,6 +12336,14 @@
     "opening_hours": null
   },
   {
+    "id": 14214436109,
+    "name": "Le Peuple",
+    "lat": 50.7264829,
+    "lon": 3.3033715,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 10805333831,
     "name": "Le Picotin",
     "lat": 50.6958438,
@@ -12480,6 +12576,14 @@
     "opening_hours": "Tu-Th 16:30-23:00; Fr-Sa 16:30-00:00; Su 16:30-21:00"
   },
   {
+    "id": 14209816241,
+    "name": "Madfries",
+    "lat": 51.0225501,
+    "lon": 4.474181,
+    "address": "Hoogstraat 68, Mechelen",
+    "opening_hours": "Tu-Su 16:30-21:00"
+  },
+  {
     "id": 11497965317,
     "name": "Magic Food",
     "lat": 51.0950121,
@@ -12590,14 +12694,6 @@
     "lon": 5.2835334,
     "address": "Chaussée Romaine 238, Waremme",
     "opening_hours": null
-  },
-  {
-    "id": 11546256427,
-    "name": "MAYO",
-    "lat": 50.8480845,
-    "lon": 4.3473854,
-    "address": "",
-    "opening_hours": "Mo-Su 12:00-14:30,18:00-21:30"
   },
   {
     "id": 1817873124,
@@ -12981,7 +13077,7 @@
     "lat": 50.6091772,
     "lon": 4.6516187,
     "address": "Grand'Rue 104, Chastre",
-    "opening_hours": null
+    "opening_hours": "Sa-Tu 17:30-21:00; We-Fr 11:30-13:30, 17:30-21:00"
   },
   {
     "id": 1274836572,
@@ -13398,14 +13494,6 @@
     "lon": 6.0075366,
     "address": "",
     "opening_hours": "Tu-Th,Sa,Su,PH 11:00-22:00; Fr 11:00-22:30"
-  },
-  {
-    "id": 275520680,
-    "name": "Rene & Viviane",
-    "lat": 51.0181503,
-    "lon": 4.8424663,
-    "address": "",
-    "opening_hours": null
   },
   {
     "id": 7208434184,
@@ -14160,6 +14248,14 @@
     "opening_hours": "Mo-Fr 08:00-14:30,17:00-21:00; Th 08:00-14:30; Sa,Su 10:00-14:30,16:30-21:00; PH 10:00-14:30,16:30-21:00"
   },
   {
+    "id": 14177582801,
+    "name": "The Flow",
+    "lat": 49.6976166,
+    "lon": 5.3119868,
+    "address": "Place Albert Ier 55",
+    "opening_hours": "Tu-Sa 11:00-14:00, 18:00-23:59; Su 11:00-21:00"
+  },
+  {
     "id": 10090607952,
     "name": "The Friterie",
     "lat": 50.6403222,
@@ -14485,14 +14581,6 @@
     "lat": 50.6693618,
     "lon": 4.6147354,
     "address": "",
-    "opening_hours": null
-  },
-  {
-    "id": 8710451734,
-    "name": "Zero Six",
-    "lat": 51.0507398,
-    "lon": 3.6561833,
-    "address": "Antoon Catriestraat 13",
     "opening_hours": null
   },
   {
