@@ -1306,10 +1306,10 @@
   {
     "id": 14106970501,
     "name": "A bon port",
-    "lat": 50.5052564,
-    "lon": 4.3875629,
+    "lat": 50.5052468,
+    "lon": 4.3875418,
     "address": "Rue de Pont-à-Celles 1d",
-    "opening_hours": "Tu-Su 17:30-21:30"
+    "opening_hours": "Tu-Su 11:30-14:00,17:30-21:30"
   },
   {
     "id": 14203647801,
@@ -1492,8 +1492,8 @@
     "name": "Au Lutin Gourmand",
     "lat": 50.4906375,
     "lon": 5.8554756,
-    "address": "Rue de la Gare, Spa",
-    "opening_hours": null
+    "address": "Rue de la Gare 37, Spa",
+    "opening_hours": "We,Fr 11:30-13:30,17:30-20:30; Su 17:30-20:30"
   },
   {
     "id": 8137915693,
@@ -1677,6 +1677,14 @@
     "lat": 51.1826603,
     "lon": 4.4482764,
     "address": "",
+    "opening_hours": null
+  },
+  {
+    "id": 4515083790,
+    "name": "Barkette",
+    "lat": 50.6443722,
+    "lon": 5.5774478,
+    "address": "Rue de la Cité 5, Liège",
     "opening_hours": null
   },
   {
@@ -2134,6 +2142,14 @@
     "lon": 4.4180836,
     "address": "",
     "opening_hours": "Mo,Tu 17:30-22:00; We,Th 11:30-14:30,17:30-22:00; Fr 11:30-14:30,17:30-22:30; Sa 12:00-22:30; Su,PH 12:00-22:00"
+  },
+  {
+    "id": 3236566756,
+    "name": "Chez Fernand et Marguerite",
+    "lat": 49.8416995,
+    "lon": 4.9704254,
+    "address": "Place Georges Mongin 14",
+    "opening_hours": "Tu-Su 12:00-13:45,18:00-20:15"
   },
   {
     "id": 5854788619,
@@ -3312,6 +3328,14 @@
     "opening_hours": "Mo-Su 11:30-14:00, 17:15-22:00"
   },
   {
+    "id": 14534053901,
+    "name": "Den BABA",
+    "lat": 50.9388761,
+    "lon": 4.0213505,
+    "address": "Gentse steenweg 129",
+    "opening_hours": null
+  },
+  {
     "id": 14400104249,
     "name": "Den Dreef",
     "lat": 50.86712,
@@ -4242,10 +4266,10 @@
   {
     "id": 7366200382,
     "name": "Frietparadijs",
-    "lat": 50.9045361,
-    "lon": 3.5285209,
+    "lat": 50.9045484,
+    "lon": 3.5285189,
     "address": "Markt 29, Kruisem",
-    "opening_hours": "Tu-Th 17:30-22:00; We-Su 11:30-13:30; Fr 17:30-23:00; Sa 18:00-23:00; Su 18:00-22:00"
+    "opening_hours": "We,Th 11:30-13:30,17:30-21:30; Fr 11:30-13:30,17:30-22:00; Sa,Su 11:30-13:30,18:00-21:30; Mo,Tu off"
   },
   {
     "id": 12087100449,
@@ -5072,14 +5096,6 @@
     "opening_hours": null
   },
   {
-    "id": 11331875191,
-    "name": "Friterie Chez Margaret",
-    "lat": 50.6872795,
-    "lon": 3.8577316,
-    "address": "Chaussée Victor Lampe 51, Ollignies",
-    "opening_hours": "Tu-Sa 11:30-14:00; Tu-Th 17:30-21:00; Fr-Sa 17:30-22:00"
-  },
-  {
     "id": 2501756039,
     "name": "Friterie Chez Mika",
     "lat": 50.4152096,
@@ -5416,6 +5432,14 @@
     "opening_hours": null
   },
   {
+    "id": 5542729804,
+    "name": "Friterie Delforge",
+    "lat": 50.4786583,
+    "lon": 5.6970103,
+    "address": "Avenue de la Porallée, Aywaille",
+    "opening_hours": "Mo,Th,Fr 11:30-14:00,17:30-21:30; We 17:30-21:30; Sa,Su 11:30-21:30"
+  },
+  {
     "id": 3024935703,
     "name": "Friterie des 3 Frontières",
     "lat": 50.2133122,
@@ -5486,6 +5510,14 @@
     "lon": 5.5939415,
     "address": "",
     "opening_hours": null
+  },
+  {
+    "id": 8852233751,
+    "name": "Friterie des Tuileries",
+    "lat": 50.6352858,
+    "lon": 5.6226055,
+    "address": "",
+    "opening_hours": "Mo-Fr 11:30-14:00,17:30-21:00; Sa,Su 17:30-21:00"
   },
   {
     "id": 4316395592,
@@ -6404,8 +6436,8 @@
     "name": "FritNick",
     "lat": 50.7655691,
     "lon": 2.8979896,
-    "address": "",
-    "opening_hours": null
+    "address": "Markt 2",
+    "opening_hours": "We-Th 11:30-13:30, 17:30-21:30; Su 11:30-14:30; Fr 11:30-13:30, 17:30-22:30; Sa 11:30-14:00, 17:30-21:30"
   },
   {
     "id": 9952729251,
@@ -6437,7 +6469,7 @@
     "lat": 50.9995758,
     "lon": 4.1750686,
     "address": "Krapstraat 171, Buggenhout",
-    "opening_hours": "Mo-We 17:00-21:00; Th off; Fr 11:30-22:00; Sa-Su 11:30-21:00"
+    "opening_hours": "Mo-We,Su 17:00-21:00; Th off; Fr-Sa 17:00-21:30"
   },
   {
     "id": 6839811179,
@@ -6936,6 +6968,14 @@
     "opening_hours": null
   },
   {
+    "id": 14530446102,
+    "name": "Frituur 't Kanon",
+    "lat": 50.8473829,
+    "lon": 2.9290263,
+    "address": "",
+    "opening_hours": null
+  },
+  {
     "id": 684093136,
     "name": "Frituur 't Kartoffeltje",
     "lat": 51.2952512,
@@ -7170,10 +7210,10 @@
   {
     "id": 1497186192,
     "name": "frituur 't Routje",
-    "lat": 51.0726891,
-    "lon": 3.5363467,
+    "lat": 51.0727514,
+    "lon": 3.5363446,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "Tu-Th 17:30-21:00; Fr-Su 11:30-13:30,17:30-21:30"
   },
   {
     "id": 9951264306,
@@ -8000,6 +8040,14 @@
     "opening_hours": "Tu 17:00-23:00; We 11:30-13:30,17:00-23:00; Th 17:00-23:30; Fr 11:30-13:30,17:00-24:00; Sa 00:00-02:00,11:30-13:30,17:00-24:00; Su 00:00-02:00,11:30-13:30,17:00-23:00"
   },
   {
+    "id": 14528324723,
+    "name": "Frituur De 5-wege",
+    "lat": 50.9271461,
+    "lon": 3.2151886,
+    "address": "Vijfwegenstraat 56, Izegem",
+    "opening_hours": null
+  },
+  {
     "id": 278890560,
     "name": "Frituur De Bareel",
     "lat": 51.0588883,
@@ -8072,6 +8120,14 @@
     "opening_hours": "We-Th 11:30-13:30,17:00-21:30; Fr 11:30-13:30,17:00-22:00; Sa-Su 17:00-21:00; Mo,Tu,PH off"
   },
   {
+    "id": 14449421625,
+    "name": "Frituur de Brugsepuurte",
+    "lat": 51.0591263,
+    "lon": 3.7044896,
+    "address": "",
+    "opening_hours": "Mo-Th 11:45-13:45, 17:00-23:00; Fr 16:00-23:59; Sa 11:45-13:45, 17:00-23:59; Su 17:00-23:59"
+  },
+  {
     "id": 4785981557,
     "name": "Frituur de Burcht",
     "lat": 51.2614075,
@@ -8098,8 +8154,8 @@
   {
     "id": 4743968866,
     "name": "Frituur De Fritterij",
-    "lat": 50.9100134,
-    "lon": 5.6816005,
+    "lat": 50.9099924,
+    "lon": 5.6814626,
     "address": "",
     "opening_hours": null
   },
@@ -8629,7 +8685,7 @@
     "lat": 51.2478092,
     "lon": 4.4594496,
     "address": "",
-    "opening_hours": "Mo-Fr 11:30-22:00; Sa-Su 16:30-22:00"
+    "opening_hours": "Mo-Su,PH 16:30-22:00"
   },
   {
     "id": 727343522,
@@ -8829,7 +8885,7 @@
     "lat": 50.9869442,
     "lon": 3.5245341,
     "address": "Markt 131",
-    "opening_hours": "Tu,Sa 17:30-22:00; We-Fr,Su 11:30-14:00,17:30-22:00"
+    "opening_hours": "Mo-Su 17:30-22:00"
   },
   {
     "id": 9661545351,
@@ -8876,7 +8932,7 @@
     "name": "Frituur Ekkergem",
     "lat": 51.0499375,
     "lon": 3.7040531,
-    "address": "Antonius Triestlaan 45, Gent",
+    "address": "",
     "opening_hours": null
   },
   {
@@ -8997,7 +9053,7 @@
     "lat": 51.2283694,
     "lon": 2.9110316,
     "address": "Karel Janssenslaan 53, Oostende",
-    "opening_hours": "Tu-Th 11:30-14:00,17:30-23:00;Fr-Sa 11:30-14:00,17:30-23:30;Su 17:00-22:00"
+    "opening_hours": "Tu-Sa 11:30-14:00, 17:00-22:30; Su 17:00-22:30"
   },
   {
     "id": 1532798349,
@@ -9920,14 +9976,6 @@
     "opening_hours": null
   },
   {
-    "id": 1916257222,
-    "name": "Frituur Molendorp",
-    "lat": 51.1690265,
-    "lon": 5.7380176,
-    "address": "Weertersteenweg",
-    "opening_hours": null
-  },
-  {
     "id": 11854142769,
     "name": "Frituur Moleneinde",
     "lat": 51.2069768,
@@ -10648,6 +10696,14 @@
     "opening_hours": null
   },
   {
+    "id": 665851833,
+    "name": "Frituur Smashhouse",
+    "lat": 50.9485551,
+    "lon": 4.3150482,
+    "address": "Stationsstraat 62, Meise",
+    "opening_hours": null
+  },
+  {
     "id": 13893924606,
     "name": "Frituur smickles",
     "lat": 51.2428759,
@@ -10886,6 +10942,14 @@
     "lon": 5.1937799,
     "address": "",
     "opening_hours": null
+  },
+  {
+    "id": 6236003054,
+    "name": "Frituur Tartaar",
+    "lat": 51.053331,
+    "lon": 3.7239193,
+    "address": "Heilige-Geeststraat 3",
+    "opening_hours": "Mo-Su 11:30-22:00"
   },
   {
     "id": 5109681947,
@@ -12008,14 +12072,6 @@
     "opening_hours": null
   },
   {
-    "id": 3236566756,
-    "name": "La Frite d'Alle",
-    "lat": 49.8416995,
-    "lon": 4.9704254,
-    "address": "Place Georges Mongin 14",
-    "opening_hours": null
-  },
-  {
     "id": 6699391694,
     "name": "La Frite de Forest",
     "lat": 50.8122102,
@@ -12060,6 +12116,14 @@
     "name": "La Frite Dorée",
     "lat": 50.4066321,
     "lon": 4.2443858,
+    "address": "",
+    "opening_hours": null
+  },
+  {
+    "id": 14515432828,
+    "name": "La Frite Dorée",
+    "lat": 50.678665,
+    "lon": 4.2389685,
     "address": "",
     "opening_hours": null
   },
@@ -13152,6 +13216,14 @@
     "opening_hours": null
   },
   {
+    "id": 11331875191,
+    "name": "Oh my Frite !",
+    "lat": 50.6872795,
+    "lon": 3.8577316,
+    "address": "Chaussée Victor Lampe 51, Ollignies",
+    "opening_hours": "Th-Su 11:45-13:45; Th-Su 17:30-21:00"
+  },
+  {
     "id": 6029480170,
     "name": "Oli's Frituur",
     "lat": 51.2301736,
@@ -13277,7 +13349,7 @@
     "lat": 51.1369665,
     "lon": 3.412997,
     "address": "",
-    "opening_hours": null
+    "opening_hours": "We-Su 11:30-13:30,17:15-21:30; Fr 11:30-13:30,17:15-22:30"
   },
   {
     "id": 6815941400,
@@ -14296,14 +14368,6 @@
     "opening_hours": null
   },
   {
-    "id": 6236003054,
-    "name": "Tartaar Bar",
-    "lat": 51.053331,
-    "lon": 3.7239193,
-    "address": "Heilige-Geeststraat 3",
-    "opening_hours": "Mo-Su 11:30-22:00"
-  },
-  {
     "id": 14039939537,
     "name": "Tartino",
     "lat": 51.1054149,
@@ -14742,14 +14806,6 @@
     "lon": 3.2036117,
     "address": "",
     "opening_hours": "Mo-Tu,Fr-Sa 10:00-14:00,17:00-21:00; Su 17:00-21:00; Jul 01-Aug 31 Mo-Su 10:00-21:00"
-  },
-  {
-    "id": 14106086231,
-    "name": "À bon port",
-    "lat": 50.5052338,
-    "lon": 4.3875213,
-    "address": "",
-    "opening_hours": "Tu-Su 11:30-14:00,17:30-21:30"
   },
   {
     "id": 8831453726,
